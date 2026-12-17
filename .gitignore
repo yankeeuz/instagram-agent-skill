@@ -3,3 +3,21 @@ __pycache__/
 *.pyc
 .venv/
 *.tmp
+
+# Ruflo local secrets and runtime data
+.env
+.env.local
+.env.*.local
+.claude-flow/data/
+.claude-flow/logs/
+.claude-flow/sessions/
+.swarm/
+
+# Ruflo per-session runtime state
+.claude-flow/mods/session.json
+.claude-flow/protector-mod/
+.claude-flow/cost/
+.claude-flow/policy/
+.claude-flow/harness-active-policy.json
+.claude/proven-config.json
+.claude/.proven-config-version
